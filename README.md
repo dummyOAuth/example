@@ -18,6 +18,7 @@ Minimal standalone sample apps for [dummyoauth](https://dummyoauth.com). Each us
 | `workos` | `@workos-inc/authkit-nextjs` | Via WorkOS connection | WorkOS keys |
 | `aspnet` | OpenIdConnect | Direct Authority | .NET SDK |
 | `spring` | Spring OAuth2 client | `issuer-uri` | Java/Maven |
+| `mcp-server-ts` | `@modelcontextprotocol/sdk` + `jose` | **MCP** authorization server (protected MCP server) | Register `http://localhost:8787/mcp` under MCP resources |
 
 ## Run
 
